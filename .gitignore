@@ -1,0 +1,8 @@
+.DS_Store
+.Rproj.user/
+.Rhistory
+.RData
+exampledeploy_hmpv_characterization/
+data/raw_genomes/
+data/alignments/
+*.RData
