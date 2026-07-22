@@ -6,7 +6,7 @@ A reproducible, QC-gated pipeline for characterizing the human metapneumovirus
 architecture of the attachment (G) and fusion (F) surface genes.
 
 📄 **Read the article:** <https://dmhenke.github.io/hmpv_research/> — a
-manuscript-style write-up of the full analysis (Parts I–III) with all figures.
+figure-led walkthrough of the analysis, with methods and references appended.
 Source in [`docs/`](docs/); enable via Settings → Pages → `main` / `/docs`.
 
 ## Cohort

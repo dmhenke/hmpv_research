@@ -1,8 +1,10 @@
 # docs/ — GitHub Pages site
 
-`index.html` is a standalone, manuscript-style article generated from
-`HMPV_Genome_GF_Evolution_updated.pptx`. It has no build step and no
-dependencies: all CSS and JS are inline, and figures are plain PNGs.
+`index.html` is a standalone, figure-led narrative article generated from
+`HMPV_Genome_GF_Evolution_updated.pptx` — a story told through the deck's 13
+figures, with methods, tables, caveats and references collected in an appendix
+at the end. It has no build step and no dependencies: all CSS and JS are
+inline, and figures are plain PNGs.
 
 ```
 docs/

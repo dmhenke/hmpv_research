@@ -1,0 +1,57 @@
+#description: Gene annotations for hMPV reference strain Human metapneumovirus isolate NL/94/01 subtype B2, complete genome
+#accession: FJ168778.1
+#organism: human metapneumovirus
+#format: gtf
+FJ168778.1	NCBI	gene	41	1246	.	+	.	gene_id "N"; gene_name "N"; 
+FJ168778.1	NCBI	transcript	41	1246	.	+	.	gene_id "N"; transcript_id "N_tx"; gene_name "N"; product "nucleoprotein"; 
+FJ168778.1	NCBI	exon	41	1246	.	+	.	gene_id "N"; transcript_id "N_tx"; exon_number "1"; gene_name "N"; 
+FJ168778.1	NCBI	five_prime_UTR	41	53	.	+	.	gene_id "N"; transcript_id "N_tx"; gene_name "N"; 
+FJ168778.1	NCBI	three_prime_UTR	1239	1246	.	+	.	gene_id "N"; transcript_id "N_tx"; gene_name "N"; 
+FJ168778.1	NCBI	CDS	54	1238	.	+	0	gene_id "N"; transcript_id "N_tx"; exon_number "1"; gene_name "N"; product "nucleoprotein"; protein_id "ACJ70103.1"; 
+FJ168778.1	NCBI	gene	1249	2157	.	+	.	gene_id "P"; gene_name "P"; 
+FJ168778.1	NCBI	transcript	1249	2157	.	+	.	gene_id "P"; transcript_id "P_tx"; gene_name "P"; product "phosphoprotein"; 
+FJ168778.1	NCBI	exon	1249	2157	.	+	.	gene_id "P"; transcript_id "P_tx"; exon_number "1"; gene_name "P"; 
+FJ168778.1	NCBI	five_prime_UTR	1249	1261	.	+	.	gene_id "P"; transcript_id "P_tx"; gene_name "P"; 
+FJ168778.1	NCBI	three_prime_UTR	2147	2157	.	+	.	gene_id "P"; transcript_id "P_tx"; gene_name "P"; 
+FJ168778.1	NCBI	CDS	1262	2146	.	+	0	gene_id "P"; transcript_id "P_tx"; exon_number "1"; gene_name "P"; product "phosphoprotein"; protein_id "ACJ70104.1"; 
+FJ168778.1	NCBI	gene	2166	3018	.	+	.	gene_id "M"; gene_name "M"; 
+FJ168778.1	NCBI	transcript	2166	3018	.	+	.	gene_id "M"; transcript_id "M_tx"; gene_name "M"; product "matrix protein"; 
+FJ168778.1	NCBI	exon	2166	3018	.	+	.	gene_id "M"; transcript_id "M_tx"; exon_number "1"; gene_name "M"; 
+FJ168778.1	NCBI	five_prime_UTR	2166	2178	.	+	.	gene_id "M"; transcript_id "M_tx"; gene_name "M"; 
+FJ168778.1	NCBI	three_prime_UTR	2944	3018	.	+	.	gene_id "M"; transcript_id "M_tx"; gene_name "M"; 
+FJ168778.1	NCBI	CDS	2179	2943	.	+	0	gene_id "M"; transcript_id "M_tx"; exon_number "1"; gene_name "M"; product "matrix protein"; protein_id "ACJ70105.1"; 
+FJ168778.1	NCBI	gene	3052	4696	.	+	.	gene_id "F"; gene_name "F"; 
+FJ168778.1	NCBI	transcript	3052	4696	.	+	.	gene_id "F"; transcript_id "F_tx"; gene_name "F"; product "fusion protein"; 
+FJ168778.1	NCBI	exon	3052	4696	.	+	.	gene_id "F"; transcript_id "F_tx"; exon_number "1"; gene_name "F"; 
+FJ168778.1	NCBI	five_prime_UTR	3052	3064	.	+	.	gene_id "F"; transcript_id "F_tx"; gene_name "F"; 
+FJ168778.1	NCBI	three_prime_UTR	4685	4696	.	+	.	gene_id "F"; transcript_id "F_tx"; gene_name "F"; 
+FJ168778.1	NCBI	CDS	3065	4684	.	+	0	gene_id "F"; transcript_id "F_tx"; exon_number "1"; gene_name "F"; product "fusion protein"; protein_id "ACJ70106.1"; 
+FJ168778.1	NCBI	gene	4698	5444	.	+	.	gene_id "M2"; gene_name "M2"; 
+FJ168778.1	NCBI	transcript	4698	5444	.	+	.	gene_id "M2"; transcript_id "M2-1_tx"; gene_name "M2"; product "matrix protein 2-1"; 
+FJ168778.1	NCBI	exon	4698	5444	.	+	.	gene_id "M2"; transcript_id "M2-1_tx"; exon_number "1"; gene_name "M2"; 
+FJ168778.1	NCBI	five_prime_UTR	4698	4710	.	+	.	gene_id "M2"; transcript_id "M2-1_tx"; gene_name "M2"; 
+FJ168778.1	NCBI	three_prime_UTR	5275	5444	.	+	.	gene_id "M2"; transcript_id "M2-1_tx"; gene_name "M2"; 
+FJ168778.1	NCBI	CDS	4711	5274	.	+	0	gene_id "M2"; transcript_id "M2-1_tx"; exon_number "1"; gene_name "M2"; product "matrix protein 2-1"; protein_id "ACJ70107.1"; 
+FJ168778.1	NCBI	transcript	4698	5444	.	+	.	gene_id "M2"; transcript_id "M2-2_tx"; gene_name "M2"; product "matrix protein 2-2"; 
+FJ168778.1	NCBI	exon	4698	5444	.	+	.	gene_id "M2"; transcript_id "M2-2_tx"; exon_number "1"; gene_name "M2"; 
+FJ168778.1	NCBI	five_prime_UTR	4698	5221	.	+	.	gene_id "M2"; transcript_id "M2-2_tx"; gene_name "M2"; 
+FJ168778.1	NCBI	three_prime_UTR	5438	5444	.	+	.	gene_id "M2"; transcript_id "M2-2_tx"; gene_name "M2"; 
+FJ168778.1	NCBI	CDS	5222	5437	.	+	0	gene_id "M2"; transcript_id "M2-2_tx"; exon_number "1"; gene_name "M2"; product "matrix protein 2-2"; protein_id "ACJ70108.1"; 
+FJ168778.1	NCBI	gene	5455	6081	.	+	.	gene_id "SH"; gene_name "SH"; 
+FJ168778.1	NCBI	transcript	5455	6081	.	+	.	gene_id "SH"; transcript_id "SH_tx"; gene_name "SH"; product "small hydrophobic protein"; 
+FJ168778.1	NCBI	exon	5455	6081	.	+	.	gene_id "SH"; transcript_id "SH_tx"; exon_number "1"; gene_name "SH"; 
+FJ168778.1	NCBI	five_prime_UTR	5455	5467	.	+	.	gene_id "SH"; transcript_id "SH_tx"; gene_name "SH"; 
+FJ168778.1	NCBI	three_prime_UTR	6002	6081	.	+	.	gene_id "SH"; transcript_id "SH_tx"; gene_name "SH"; 
+FJ168778.1	NCBI	CDS	5468	6001	.	+	0	gene_id "SH"; transcript_id "SH_tx"; exon_number "1"; gene_name "SH"; product "small hydrophobic protein"; protein_id "ACJ70109.1"; 
+FJ168778.1	NCBI	gene	6199	6930	.	+	.	gene_id "G"; gene_name "G"; 
+FJ168778.1	NCBI	transcript	6199	6930	.	+	.	gene_id "G"; transcript_id "G_tx"; gene_name "G"; product "attachment protein"; 
+FJ168778.1	NCBI	exon	6199	6930	.	+	.	gene_id "G"; transcript_id "G_tx"; exon_number "1"; gene_name "G"; 
+FJ168778.1	NCBI	five_prime_UTR	6199	6211	.	+	.	gene_id "G"; transcript_id "G_tx"; gene_name "G"; 
+FJ168778.1	NCBI	three_prime_UTR	6923	6930	.	+	.	gene_id "G"; transcript_id "G_tx"; gene_name "G"; 
+FJ168778.1	NCBI	CDS	6212	6922	.	+	0	gene_id "G"; transcript_id "G_tx"; exon_number "1"; gene_name "G"; product "attachment protein"; protein_id "ACJ70110.1"; 
+FJ168778.1	NCBI	gene	7098	13135	.	+	.	gene_id "L"; gene_name "L"; 
+FJ168778.1	NCBI	transcript	7098	13135	.	+	.	gene_id "L"; transcript_id "L_tx"; gene_name "L"; product "RNA-dependent RNA polymerase"; 
+FJ168778.1	NCBI	exon	7098	13135	.	+	.	gene_id "L"; transcript_id "L_tx"; exon_number "1"; gene_name "L"; 
+FJ168778.1	NCBI	five_prime_UTR	7098	7110	.	+	.	gene_id "L"; transcript_id "L_tx"; gene_name "L"; 
+FJ168778.1	NCBI	three_prime_UTR	13129	13135	.	+	.	gene_id "L"; transcript_id "L_tx"; gene_name "L"; 
+FJ168778.1	NCBI	CDS	7111	13128	.	+	0	gene_id "L"; transcript_id "L_tx"; exon_number "1"; gene_name "L"; product "RNA-dependent RNA polymerase"; protein_id "ACJ70111.1"; 

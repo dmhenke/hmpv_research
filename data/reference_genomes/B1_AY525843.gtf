@@ -1,0 +1,41 @@
+#description: Gene annotations for hMPV reference strain Human metapneumovirus isolate NL/1/99, complete genome
+#accession: AY525843.1
+#organism: human metapneumovirus
+#format: gtf
+AY525843.1	NCBI	gene	54	1238	.	+	.	gene_id "N"; gene_name "N"; 
+AY525843.1	NCBI	transcript	54	1238	.	+	.	gene_id "N"; transcript_id "N_tx"; gene_name "N"; product "nucleoprotein"; 
+AY525843.1	NCBI	exon	54	1238	.	+	.	gene_id "N"; transcript_id "N_tx"; exon_number "1"; gene_name "N"; 
+AY525843.1	NCBI	CDS	54	1238	.	+	0	gene_id "N"; transcript_id "N_tx"; exon_number "1"; gene_name "N"; product "nucleoprotein"; protein_id "AAS92879.1"; 
+AY525843.1	NCBI	gene	1262	2146	.	+	.	gene_id "P"; gene_name "P"; 
+AY525843.1	NCBI	transcript	1262	2146	.	+	.	gene_id "P"; transcript_id "P_tx"; gene_name "P"; product "phosphoprotein"; 
+AY525843.1	NCBI	exon	1262	2146	.	+	.	gene_id "P"; transcript_id "P_tx"; exon_number "1"; gene_name "P"; 
+AY525843.1	NCBI	CDS	1262	2146	.	+	0	gene_id "P"; transcript_id "P_tx"; exon_number "1"; gene_name "P"; product "phosphoprotein"; protein_id "AAS92880.1"; 
+AY525843.1	NCBI	gene	2179	2943	.	+	.	gene_id "M"; gene_name "M"; 
+AY525843.1	NCBI	transcript	2179	2943	.	+	.	gene_id "M"; transcript_id "M_tx"; gene_name "M"; product "matrix protein"; 
+AY525843.1	NCBI	exon	2179	2943	.	+	.	gene_id "M"; transcript_id "M_tx"; exon_number "1"; gene_name "M"; 
+AY525843.1	NCBI	CDS	2179	2943	.	+	0	gene_id "M"; transcript_id "M_tx"; exon_number "1"; gene_name "M"; product "matrix protein"; protein_id "AAS92881.1"; 
+AY525843.1	NCBI	gene	3065	4684	.	+	.	gene_id "F"; gene_name "F"; 
+AY525843.1	NCBI	transcript	3065	4684	.	+	.	gene_id "F"; transcript_id "F_tx"; gene_name "F"; product "fusion protein"; 
+AY525843.1	NCBI	exon	3065	4684	.	+	.	gene_id "F"; transcript_id "F_tx"; exon_number "1"; gene_name "F"; 
+AY525843.1	NCBI	CDS	3065	4684	.	+	0	gene_id "F"; transcript_id "F_tx"; exon_number "1"; gene_name "F"; product "fusion protein"; protein_id "AAS92882.1"; 
+AY525843.1	NCBI	gene	4711	5437	.	+	.	gene_id "M2"; gene_name "M2"; 
+AY525843.1	NCBI	transcript	4711	5437	.	+	.	gene_id "M2"; transcript_id "M2-1_tx"; gene_name "M2"; product "matrix protein 2-1"; 
+AY525843.1	NCBI	exon	4711	5437	.	+	.	gene_id "M2"; transcript_id "M2-1_tx"; exon_number "1"; gene_name "M2"; 
+AY525843.1	NCBI	three_prime_UTR	5275	5437	.	+	.	gene_id "M2"; transcript_id "M2-1_tx"; gene_name "M2"; 
+AY525843.1	NCBI	CDS	4711	5274	.	+	0	gene_id "M2"; transcript_id "M2-1_tx"; exon_number "1"; gene_name "M2"; product "matrix protein 2-1"; protein_id "AAS92883.2"; 
+AY525843.1	NCBI	transcript	4711	5437	.	+	.	gene_id "M2"; transcript_id "M2-2_tx"; gene_name "M2"; product "matrix protein 2-2"; 
+AY525843.1	NCBI	exon	4711	5437	.	+	.	gene_id "M2"; transcript_id "M2-2_tx"; exon_number "1"; gene_name "M2"; 
+AY525843.1	NCBI	five_prime_UTR	4711	5221	.	+	.	gene_id "M2"; transcript_id "M2-2_tx"; gene_name "M2"; 
+AY525843.1	NCBI	CDS	5222	5437	.	+	0	gene_id "M2"; transcript_id "M2-2_tx"; exon_number "1"; gene_name "M2"; product "matrix protein 2-2"; protein_id "AAS92884.1"; 
+AY525843.1	NCBI	gene	5470	6003	.	+	.	gene_id "SH"; gene_name "SH"; 
+AY525843.1	NCBI	transcript	5470	6003	.	+	.	gene_id "SH"; transcript_id "SH_tx"; gene_name "SH"; product "small hydrophobic protein"; 
+AY525843.1	NCBI	exon	5470	6003	.	+	.	gene_id "SH"; transcript_id "SH_tx"; exon_number "1"; gene_name "SH"; 
+AY525843.1	NCBI	CDS	5470	6003	.	+	0	gene_id "SH"; transcript_id "SH_tx"; exon_number "1"; gene_name "SH"; product "small hydrophobic protein"; protein_id "AAS92885.2"; 
+AY525843.1	NCBI	gene	6210	6884	.	+	.	gene_id "G"; gene_name "G"; 
+AY525843.1	NCBI	transcript	6210	6884	.	+	.	gene_id "G"; transcript_id "G_tx"; gene_name "G"; product "attachment protein"; 
+AY525843.1	NCBI	exon	6210	6884	.	+	.	gene_id "G"; transcript_id "G_tx"; exon_number "1"; gene_name "G"; 
+AY525843.1	NCBI	CDS	6210	6884	.	+	0	gene_id "G"; transcript_id "G_tx"; exon_number "1"; gene_name "G"; product "attachment protein"; protein_id "AAS92886.2"; 
+AY525843.1	NCBI	gene	7124	13141	.	+	.	gene_id "L"; gene_name "L"; 
+AY525843.1	NCBI	transcript	7124	13141	.	+	.	gene_id "L"; transcript_id "L_tx"; gene_name "L"; product "RNA dependent RNA polymerase"; 
+AY525843.1	NCBI	exon	7124	13141	.	+	.	gene_id "L"; transcript_id "L_tx"; exon_number "1"; gene_name "L"; 
+AY525843.1	NCBI	CDS	7124	13141	.	+	0	gene_id "L"; transcript_id "L_tx"; exon_number "1"; gene_name "L"; product "RNA dependent RNA polymerase"; protein_id "AAS92887.1"; 

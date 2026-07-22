@@ -1,0 +1,41 @@
+#description: Gene annotations for hMPV reference strain Human metapneumovirus isolate 00-1, complete genome
+#accession: NC_039199.1
+#organism: human metapneumovirus
+#format: gtf
+NC_039199.1	NCBI	gene	40	1224	.	+	.	gene_id "N"; gene_name "N"; locus_tag "D1Y22_gp1"; db_xref "GeneID:37626968"; 
+NC_039199.1	NCBI	transcript	40	1224	.	+	.	gene_id "N"; transcript_id "N_tx"; gene_name "N"; product "nucleoprotein"; 
+NC_039199.1	NCBI	exon	40	1224	.	+	.	gene_id "N"; transcript_id "N_tx"; exon_number "1"; gene_name "N"; 
+NC_039199.1	NCBI	CDS	40	1224	.	+	0	gene_id "N"; transcript_id "N_tx"; exon_number "1"; gene_name "N"; product "nucleoprotein"; protein_id "YP_009513265.1"; 
+NC_039199.1	NCBI	gene	1248	2132	.	+	.	gene_id "P"; gene_name "P"; locus_tag "D1Y22_gp2"; db_xref "GeneID:37626964"; 
+NC_039199.1	NCBI	transcript	1248	2132	.	+	.	gene_id "P"; transcript_id "P_tx"; gene_name "P"; product "phosphoprotein"; 
+NC_039199.1	NCBI	exon	1248	2132	.	+	.	gene_id "P"; transcript_id "P_tx"; exon_number "1"; gene_name "P"; 
+NC_039199.1	NCBI	CDS	1248	2132	.	+	0	gene_id "P"; transcript_id "P_tx"; exon_number "1"; gene_name "P"; product "phosphoprotein"; protein_id "YP_009513266.1"; 
+NC_039199.1	NCBI	gene	2165	2929	.	+	.	gene_id "M"; gene_name "M"; locus_tag "D1Y22_gp3"; db_xref "GeneID:37626965"; 
+NC_039199.1	NCBI	transcript	2165	2929	.	+	.	gene_id "M"; transcript_id "M_tx"; gene_name "M"; product "matrix protein"; 
+NC_039199.1	NCBI	exon	2165	2929	.	+	.	gene_id "M"; transcript_id "M_tx"; exon_number "1"; gene_name "M"; 
+NC_039199.1	NCBI	CDS	2165	2929	.	+	0	gene_id "M"; transcript_id "M_tx"; exon_number "1"; gene_name "M"; product "matrix protein"; protein_id "YP_009513267.1"; 
+NC_039199.1	NCBI	gene	3052	4671	.	+	.	gene_id "F"; gene_name "F"; locus_tag "D1Y22_gp4"; db_xref "GeneID:37626966"; 
+NC_039199.1	NCBI	transcript	3052	4671	.	+	.	gene_id "F"; transcript_id "F_tx"; gene_name "F"; product "fusion protein"; 
+NC_039199.1	NCBI	exon	3052	4671	.	+	.	gene_id "F"; transcript_id "F_tx"; exon_number "1"; gene_name "F"; 
+NC_039199.1	NCBI	CDS	3052	4671	.	+	0	gene_id "F"; transcript_id "F_tx"; exon_number "1"; gene_name "F"; product "fusion protein"; protein_id "YP_009513268.1"; 
+NC_039199.1	NCBI	gene	4737	5463	.	+	.	gene_id "M2"; gene_name "M2"; locus_tag "D1Y22_gp5"; db_xref "GeneID:37626967"; 
+NC_039199.1	NCBI	transcript	4737	5463	.	+	.	gene_id "M2"; transcript_id "M2-1_tx"; gene_name "M2"; product "matrix protein 2-1"; 
+NC_039199.1	NCBI	exon	4737	5463	.	+	.	gene_id "M2"; transcript_id "M2-1_tx"; exon_number "1"; gene_name "M2"; 
+NC_039199.1	NCBI	three_prime_UTR	5301	5463	.	+	.	gene_id "M2"; transcript_id "M2-1_tx"; gene_name "M2"; 
+NC_039199.1	NCBI	CDS	4737	5300	.	+	0	gene_id "M2"; transcript_id "M2-1_tx"; exon_number "1"; gene_name "M2"; product "matrix protein 2-1"; protein_id "YP_009513269.1"; 
+NC_039199.1	NCBI	transcript	4737	5463	.	+	.	gene_id "M2"; transcript_id "M2-2_tx"; gene_name "M2"; product "matrix protein 2-2"; 
+NC_039199.1	NCBI	exon	4737	5463	.	+	.	gene_id "M2"; transcript_id "M2-2_tx"; exon_number "1"; gene_name "M2"; 
+NC_039199.1	NCBI	five_prime_UTR	4737	5247	.	+	.	gene_id "M2"; transcript_id "M2-2_tx"; gene_name "M2"; 
+NC_039199.1	NCBI	CDS	5248	5463	.	+	0	gene_id "M2"; transcript_id "M2-2_tx"; exon_number "1"; gene_name "M2"; product "matrix protein 2-2"; protein_id "YP_009513270.1"; 
+NC_039199.1	NCBI	gene	5494	6045	.	+	.	gene_id "SH"; gene_name "SH"; locus_tag "D1Y22_gp6"; db_xref "GeneID:37626961"; 
+NC_039199.1	NCBI	transcript	5494	6045	.	+	.	gene_id "SH"; transcript_id "SH_tx"; gene_name "SH"; product "small hydrophobic protein"; 
+NC_039199.1	NCBI	exon	5494	6045	.	+	.	gene_id "SH"; transcript_id "SH_tx"; exon_number "1"; gene_name "SH"; 
+NC_039199.1	NCBI	CDS	5494	6045	.	+	0	gene_id "SH"; transcript_id "SH_tx"; exon_number "1"; gene_name "SH"; product "small hydrophobic protein"; protein_id "YP_009513271.1"; 
+NC_039199.1	NCBI	gene	6247	6957	.	+	.	gene_id "G"; gene_name "G"; locus_tag "D1Y22_gp7"; db_xref "GeneID:37626962"; 
+NC_039199.1	NCBI	transcript	6247	6957	.	+	.	gene_id "G"; transcript_id "G_tx"; gene_name "G"; product "attachment glycoprotein"; 
+NC_039199.1	NCBI	exon	6247	6957	.	+	.	gene_id "G"; transcript_id "G_tx"; exon_number "1"; gene_name "G"; 
+NC_039199.1	NCBI	CDS	6247	6957	.	+	0	gene_id "G"; transcript_id "G_tx"; exon_number "1"; gene_name "G"; product "attachment glycoprotein"; protein_id "YP_009513272.1"; 
+NC_039199.1	NCBI	gene	7167	13184	.	+	.	gene_id "L"; gene_name "L"; locus_tag "D1Y22_gp8"; db_xref "GeneID:37626963"; 
+NC_039199.1	NCBI	transcript	7167	13184	.	+	.	gene_id "L"; transcript_id "L_tx"; gene_name "L"; product "RNA-dependent RNA polymerase"; 
+NC_039199.1	NCBI	exon	7167	13184	.	+	.	gene_id "L"; transcript_id "L_tx"; exon_number "1"; gene_name "L"; 
+NC_039199.1	NCBI	CDS	7167	13184	.	+	0	gene_id "L"; transcript_id "L_tx"; exon_number "1"; gene_name "L"; product "RNA-dependent RNA polymerase"; protein_id "YP_009513273.1"; 
